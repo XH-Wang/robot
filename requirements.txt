@@ -1,0 +1,43 @@
+# 机器人算法学习 · Python 依赖
+# 安装：pip install -r requirements.txt
+# 建议使用虚拟环境：python -m venv .venv && source .venv/bin/activate
+
+# --- 数值与科学计算 ---
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+sympy>=1.12          # 符号推导与公式校验
+
+# --- 优化与建模 ---
+casadi>=3.6          # 轨迹优化 / MPC (NLP 建模)
+osqp>=0.6           # QP 求解器
+clarabel>=0.6       # conic solver
+
+# --- 机器人建模 ---
+pin>=2.3.0          # 刚体动力学 (RNEA / CRBI)
+pin-pink>=3.0       # Pinocchio Python 绑定
+robotics-toolbox-python>=1.0  # Corke 工具箱 Python 版
+
+# --- 强化学习 ---
+gymnasium>=0.29
+stable-baselines3>=2.3
+torch>=2.1
+
+# --- 状态估计与 SLAM ---
+gtsam>=4.2
+g2o-python>=0.4
+
+# --- 规划 ---
+ompl>=1.6          # 需系统安装 OMPL，可用 conda/apt 安装后 pip 装绑定
+
+# --- 数据与工具 ---
+pandas>=2.0
+scikit-learn>=1.3
+tqdm>=4.66
+PyYAML>=6.0
+matplotlib-inline>=0.1
+
+# --- 开发工具 ---
+pytest>=7.4
+pre-commit>=3.5
+ruff>=0.1
