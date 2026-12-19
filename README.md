@@ -137,6 +137,7 @@ flowchart LR
 | **核心概念** | MDP / POMDP、值函数与 Bellman 方程、策略梯度、Actor-Critic（PPO/SAC/TD3）、离线 RL、模仿学习（BC/DAgger）、模型学习与规划（MBRL）、Sim2Real 域随机化、探索与安全性 |
 | **动手任务** | ① 手推 Bellman 方程与策略梯度；② Gymnasium 上实现 PPO 与 SAC 各一次；③ 在倒立摆上对比 LQR 与 SAC；④ 分析 Sim2Real 差距来源 |
 | **产出物** | `notes/06_learning/`；`src/learning/`（`ppo.py`、`sac.py`、`bc.py`） |
+| **已有示例** | `experiments/06_learning_mnist_cnn.py`：MNIST CNN 基线（3 epoch → 测试 99.38%，RTX 2060 约 60s；含 `--infer` 外部图片推理） |
 | **验收** | 能回答「在什么问题上 RL 会比经典控制更差，为什么」 |
 
 ### 阶段 7 · 系统集成与工程（4–6 周）
