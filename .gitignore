@@ -53,3 +53,6 @@ Thumbs.db
 *.sublime-workspace
 .project
 .pydevproject
+
+# 本地助手元数据（不纳入版本管理）
+.workbuddy/
