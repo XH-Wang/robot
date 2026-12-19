@@ -38,6 +38,13 @@ ros2_ws/build/
 ros2_ws/install/
 ros2_ws/log/
 
+# 工具缓存
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
 # IDE
 .vscode/
 .idea/
