@@ -1,6 +1,12 @@
 # 机器人算法学习 · Python 依赖
 # 安装：pip install -r requirements.txt
 # 建议使用虚拟环境：python -m venv .venv && source .venv/bin/activate
+#
+# CUDA 版 PyTorch 需单独从官方索引安装（避免装成 CPU 版）：
+#   RTX 2060 (Turing, sm_75) / 驱动 620.73 (CUDA 13.5) → cu126 wheel 可直接用
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
+#   验证：python -c "import torch; print(torch.__version__, torch.cuda.is_available(), torch.cuda.get_device_name(0))"
+#   （无需安装系统 nvcc / CUDA Toolkit，wheel 自带运行时）
 
 # --- 数值与科学计算 ---
 numpy>=1.24
