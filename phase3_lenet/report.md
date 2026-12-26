@@ -1454,4 +1454,17 @@ Git：仓库 `/Users/zyl/mnist_width_study`，分支 main。前两阶段提交�
 
 `.gitignore` 仅忽略 `out/ckpt/*.pt`（约 11 MB，可由 `train.py` 用相同种子与代码复现）；`out/weights/*.pt`（初始化权重，约 2.6 MB）、梯度 JSON、metrics 目录全部入库。未推送到任何远程仓库（环境 SSH 配置不可用，且任务要求不推远程）。
 
-**提交记录**：见文末 Git 提交输出。
+**提交记录**
+
+| 序号 | commit | 内容 |
+|---|---|---|
+| 1 | `5f0cc6b` | phase3: 新增 LeNet 与多层 CNN 对比实验（PyTorch 实现，12 次训练 + 全量数据采集）——全部 src、configs、README、report.md、out/metrics、out/weights、out/gradients、日志 |
+| 2 | 见下一条 `docs` 提交 | 在 report.md 中补写本提交记录 |
+
+`git log --oneline` 前三条：
+
+```
+5f0cc6b phase3: 新增 LeNet 与多层 CNN 对比实验（PyTorch 实现，12 次训练 + 全量数据采集）
+cbcfcbf 第二阶段：极简 CNN 与 MLP 对比（纯 NumPy im2col 卷积，13 模型 39 次训练，卷积核/特征图/平移鲁棒性分析）
+3836ebf 初始提交：MNIST 隐藏层宽度消融（纯 NumPy 实现，27 次训练，14 张图，自包含 HTML 报告）
+```
