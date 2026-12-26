@@ -343,6 +343,7 @@ def main():
     A("- 训练轮次全程 30 轮，三个种子配置一致；30 轮后未调整超参数。")
     A("- 无缺失数据：第 1~14 节所需数值均由真实运行产生并落盘。")
     A("- 环境说明：默认 `python3`（3.13.12）未安装 PyTorch；实际使用 `~/miniconda3/envs/robot/bin/python`（3.11.18，PyTorch 2.14.1+cu126）。")
+    A("- 后续操作记录：报告生成后，按用户明确指示，将源码、配置与报告整理归入工作区仓库 `/home/kk/src/robot/experiments/vision_encoder_study/phase1_cifar10/` 并推送至 `git@github.com:XH-Wang/robot.git` 的 `main` 分支（提交 `3109c46`）；数据集、Checkpoint 与特征图等大体积产物未推送。")
     A("")
 
     # 16 目录与Git
