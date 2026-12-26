@@ -138,6 +138,7 @@ flowchart LR
 | **动手任务** | ① 手推 Bellman 方程与策略梯度；② Gymnasium 上实现 PPO 与 SAC 各一次；③ 在倒立摆上对比 LQR 与 SAC；④ 分析 Sim2Real 差距来源 |
 | **产出物** | `notes/06_learning/`；`src/learning/`（`ppo.py`、`sac.py`、`bc.py`） |
 | **已有示例** | 模块 `src/learning/mnist_cnn.py`（模型/数据/训练/评估/推理）+ 入口 `experiments/06_learning_mnist_cnn.py`：MNIST CNN 基线（3 epoch → 测试 99.38%，RTX 2060 约 60s；`--infer` 外部图片推理）+ `tests/test_mnist_cnn.py`（8 项单测） |
+| **延伸实验** | `experiments/mnist_width_study/`：MNIST 三阶段系列（纯 NumPy 宽度消融 27 次训练 → 纯 NumPy im2col CNN 对比 39 次 → PyTorch LeNet 结构演进 12 次），带完整报告与全部原始指标，入口见该目录 `README.md` |
 | **验收** | 能回答「在什么问题上 RL 会比经典控制更差，为什么」 |
 
 ### 阶段 7 · 系统集成与工程（4–6 周）
@@ -176,6 +177,8 @@ robot/
 │   ├── learning/              # PPO、SAC、BC
 │   └── system/                # 行为树、ROS2 封装
 ├── experiments/               # 实验脚本与配置（CLI + 日志 + 绘图，可复现入口）
+│   ├── 06_learning_mnist_cnn.py
+│   └── mnist_width_study/     # MNIST 三阶段系列：宽度消融 → CNN → LeNet（独立可复现工程）
 ├── tests/                     # 单元测试（pytest；不依赖下载与训练）
 ├── plots/                     # 图表输出（由 experiments 自动生成）
 ├── ros2_ws/                   # ROS 2 工作区（阶段 7）

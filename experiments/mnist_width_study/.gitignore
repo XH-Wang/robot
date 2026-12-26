@@ -1,8 +1,13 @@
-# 原始数据（52 MB，可由 MNIST 官方重新下载）
+# MNIST 三阶段实验的统一忽略规则
+# 原始数据（52 MB，可从 MNIST 官方重新下载）
 data/
-# 断点状态与权重（体积大，可由 run_all.py 重新生成）
-out/state/
-out/ckpt/
+
+# Python 缓存
 __pycache__/
 *.pyc
+.ipynb_checkpoints/
 .DS_Store
+
+# 断点与 checkpoint（体积大，可由各阶段脚本用同种子同代码重新生成）
+**/out/ckpt/
+**/out/state/
