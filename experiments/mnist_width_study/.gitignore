@@ -1,0 +1,8 @@
+# 原始数据（52 MB，可由 MNIST 官方重新下载）
+data/
+# 断点状态与权重（体积大，可由 run_all.py 重新生成）
+out/state/
+out/ckpt/
+__pycache__/
+*.pyc
+.DS_Store

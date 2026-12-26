@@ -1,0 +1,19 @@
+{
+ "code": "L1",
+ "seed": 123,
+ "tag": "L1_s123",
+ "params": 20490,
+ "best_epoch": 22,
+ "best_val_acc": 0.9886,
+ "best_val_loss": 0.041628764915466306,
+ "final_train_acc": 0.99712,
+ "final_train_loss": 0.01031947972536087,
+ "final_val_acc": 0.9872,
+ "final_val_loss": 0.04519752712249756,
+ "best_test_acc": 0.9883,
+ "best_test_loss": 0.03689560039043426,
+ "final_test_acc": 0.9879,
+ "final_test_loss": 0.03963822128772736,
+ "train_time": 208.51042912504636,
+ "epoch_time_mean": 6.945893816739166
+}

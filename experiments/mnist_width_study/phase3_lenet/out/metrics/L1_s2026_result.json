@@ -1,0 +1,19 @@
+{
+ "code": "L1",
+ "seed": 2026,
+ "tag": "L1_s2026",
+ "params": 20490,
+ "best_epoch": 25,
+ "best_val_acc": 0.9865,
+ "best_val_loss": 0.04870826816558838,
+ "final_train_acc": 0.99782,
+ "final_train_loss": 0.009353281022589654,
+ "final_val_acc": 0.9844,
+ "final_val_loss": 0.05583236961364746,
+ "best_test_acc": 0.9874,
+ "best_test_loss": 0.03901143770217896,
+ "final_test_acc": 0.9858,
+ "final_test_loss": 0.04712258243560791,
+ "train_time": 209.74516162497457,
+ "epoch_time_mean": 6.9868187279324045
+}

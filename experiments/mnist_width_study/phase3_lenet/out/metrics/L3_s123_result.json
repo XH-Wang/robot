@@ -1,0 +1,19 @@
+{
+ "code": "L3",
+ "seed": 123,
+ "tag": "L3_s123",
+ "params": 61706,
+ "best_epoch": 30,
+ "best_val_acc": 0.9891,
+ "best_val_loss": 0.053201023292541505,
+ "final_train_acc": 0.99996,
+ "final_train_loss": 0.0007706515683280304,
+ "final_val_acc": 0.9891,
+ "final_val_loss": 0.053201023292541505,
+ "best_test_acc": 0.9905,
+ "best_test_loss": 0.04464463791847229,
+ "final_test_acc": 0.9905,
+ "final_test_loss": 0.04464463791847229,
+ "train_time": 200.72240750002675,
+ "epoch_time_mean": 6.685579465135621
+}

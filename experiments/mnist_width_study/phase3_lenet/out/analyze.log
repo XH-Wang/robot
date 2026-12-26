@@ -1,0 +1,11 @@
+[1/10] structure
+[2/10] bench
+[3/10] first layer kernels
+[4/10] second layer kernels
+[5/10] manual conv
+[6/10] conv3 vs linear
+[7/10] layer features
+[8/10] redundancy
+[9/10] robustness
+[10/10] errors
+done 46.50469108298421 s peak 1520.65625 MB

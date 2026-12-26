@@ -1,0 +1,122 @@
+[
+ {
+  "item": "L0 \u53c2\u6570\u91cf\u4e0e\u7406\u8bba\u503c",
+  "actual": 31530,
+  "theory": 31530,
+  "ok": true
+ },
+ {
+  "item": "L0 MACs \u884c\u6c42\u548c\u4e00\u81f4",
+  "actual": 144256,
+  "theory": 144256,
+  "ok": true
+ },
+ {
+  "item": "L0 Encoder+Head=\u603b\u53c2\u6570",
+  "actual": 31530,
+  "theory": 31530,
+  "ok": true
+ },
+ {
+  "item": "L1 \u53c2\u6570\u91cf\u4e0e\u7406\u8bba\u503c",
+  "actual": 20490,
+  "theory": 20490,
+  "ok": true
+ },
+ {
+  "item": "L1 MACs \u884c\u6c42\u548c\u4e00\u81f4",
+  "actual": 1031744,
+  "theory": 1031744,
+  "ok": true
+ },
+ {
+  "item": "L1 Encoder+Head=\u603b\u53c2\u6570",
+  "actual": 20490,
+  "theory": 20490,
+  "ok": true
+ },
+ {
+  "item": "L2 \u53c2\u6570\u91cf\u4e0e\u7406\u8bba\u503c",
+  "actual": 105866,
+  "theory": 105866,
+  "ok": true
+ },
+ {
+  "item": "L2 MACs \u884c\u6c42\u548c\u4e00\u81f4",
+  "actual": 1117056,
+  "theory": 1117056,
+  "ok": true
+ },
+ {
+  "item": "L2 Encoder+Head=\u603b\u53c2\u6570",
+  "actual": 105866,
+  "theory": 105866,
+  "ok": true
+ },
+ {
+  "item": "L3 \u53c2\u6570\u91cf\u4e0e\u7406\u8bba\u503c",
+  "actual": 61706,
+  "theory": 61706,
+  "ok": true
+ },
+ {
+  "item": "L3 MACs \u884c\u6c42\u548c\u4e00\u81f4",
+  "actual": 416520,
+  "theory": 416520,
+  "ok": true
+ },
+ {
+  "item": "L3 Encoder+Head=\u603b\u53c2\u6570",
+  "actual": 61706,
+  "theory": 61706,
+  "ok": true
+ },
+ {
+  "item": "L0 \u6df7\u6dc6\u77e9\u9635\u603b\u548c",
+  "actual": 10000,
+  "theory": 10000,
+  "ok": true
+ },
+ {
+  "item": "L0 \u6df7\u6dc6\u77e9\u9635\u603b\u548c",
+  "actual": 10000,
+  "theory": 10000,
+  "ok": true
+ },
+ {
+  "item": "L1 \u6df7\u6dc6\u77e9\u9635\u603b\u548c",
+  "actual": 10000,
+  "theory": 10000,
+  "ok": true
+ },
+ {
+  "item": "L2 \u6df7\u6dc6\u77e9\u9635\u603b\u548c",
+  "actual": 10000,
+  "theory": 10000,
+  "ok": true
+ },
+ {
+  "item": "L3 \u6df7\u6dc6\u77e9\u9635\u603b\u548c",
+  "actual": 10000,
+  "theory": 10000,
+  "ok": true
+ },
+ {
+  "item": "\u5e73\u79fb\u6837\u672c\u603b\u6570\u4e00\u81f4",
+  "actual": 1,
+  "theory": 1,
+  "ok": true
+ },
+ {
+  "item": "L3 \u624b\u52a8\u5377\u79ef\u9010\u901a\u9053\u548c = \u603b\u548c",
+  "actual": 0.5591137707233429,
+  "theory": 0.5591137409210205,
+  "ok": true
+ },
+ {
+  "item": "conv3 \u53c2\u6570\u91cf = Linear(400,120)",
+  "actual": 48120,
+  "theory": 48120,
+  "ok": true
+ }
+]
