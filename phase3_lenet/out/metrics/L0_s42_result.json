@@ -1,0 +1,19 @@
+{
+ "code": "L0",
+ "seed": 42,
+ "tag": "L0_s42",
+ "params": 31530,
+ "best_epoch": 29,
+ "best_val_acc": 0.9833,
+ "best_val_loss": 0.05664807472229004,
+ "final_train_acc": 0.99298,
+ "final_train_loss": 0.026810780587792397,
+ "final_val_acc": 0.9805,
+ "final_val_loss": 0.05873457374572754,
+ "best_test_acc": 0.9825,
+ "best_test_loss": 0.052744584465026854,
+ "final_test_acc": 0.9826,
+ "final_test_loss": 0.05548548450469971,
+ "train_time": 89.05837950005662,
+ "epoch_time_mean": 2.966126294480637
+}

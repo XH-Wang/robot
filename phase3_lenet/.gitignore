@@ -1,0 +1,2 @@
+# 模型 checkpoint（约 11 MB，可由 train.py 用相同种子与代码复现）
+out/ckpt/*.pt

@@ -1,0 +1,238 @@
+{
+ "MODEL_SPECS": {
+  "L0": [
+   {
+    "name": "conv1",
+    "type": "conv",
+    "cin": 1,
+    "cout": 16,
+    "k": 3,
+    "stride": 1,
+    "pad": 1
+   },
+   {
+    "name": "relu1",
+    "type": "relu"
+   },
+   {
+    "name": "pool1",
+    "type": "pool",
+    "k": 2,
+    "stride": 2
+   },
+   {
+    "name": "flatten",
+    "type": "flatten"
+   },
+   {
+    "name": "fc1",
+    "type": "linear",
+    "nin": 3136,
+    "nout": 10
+   }
+  ],
+  "L1": [
+   {
+    "name": "conv1",
+    "type": "conv",
+    "cin": 1,
+    "cout": 16,
+    "k": 3,
+    "stride": 1,
+    "pad": 1
+   },
+   {
+    "name": "relu1",
+    "type": "relu"
+   },
+   {
+    "name": "pool1",
+    "type": "pool",
+    "k": 2,
+    "stride": 2
+   },
+   {
+    "name": "conv2",
+    "type": "conv",
+    "cin": 16,
+    "cout": 32,
+    "k": 3,
+    "stride": 1,
+    "pad": 1
+   },
+   {
+    "name": "relu2",
+    "type": "relu"
+   },
+   {
+    "name": "pool2",
+    "type": "pool",
+    "k": 2,
+    "stride": 2
+   },
+   {
+    "name": "flatten",
+    "type": "flatten"
+   },
+   {
+    "name": "fc1",
+    "type": "linear",
+    "nin": 1568,
+    "nout": 10
+   }
+  ],
+  "L2": [
+   {
+    "name": "conv1",
+    "type": "conv",
+    "cin": 1,
+    "cout": 16,
+    "k": 3,
+    "stride": 1,
+    "pad": 1
+   },
+   {
+    "name": "relu1",
+    "type": "relu"
+   },
+   {
+    "name": "pool1",
+    "type": "pool",
+    "k": 2,
+    "stride": 2
+   },
+   {
+    "name": "conv2",
+    "type": "conv",
+    "cin": 16,
+    "cout": 32,
+    "k": 3,
+    "stride": 1,
+    "pad": 1
+   },
+   {
+    "name": "relu2",
+    "type": "relu"
+   },
+   {
+    "name": "pool2",
+    "type": "pool",
+    "k": 2,
+    "stride": 2
+   },
+   {
+    "name": "flatten",
+    "type": "flatten"
+   },
+   {
+    "name": "fc1",
+    "type": "linear",
+    "nin": 1568,
+    "nout": 64
+   },
+   {
+    "name": "relu3",
+    "type": "relu"
+   },
+   {
+    "name": "fc2",
+    "type": "linear",
+    "nin": 64,
+    "nout": 10
+   }
+  ],
+  "L3": [
+   {
+    "name": "conv1",
+    "type": "conv",
+    "cin": 1,
+    "cout": 6,
+    "k": 5,
+    "stride": 1,
+    "pad": 2
+   },
+   {
+    "name": "relu1",
+    "type": "relu"
+   },
+   {
+    "name": "pool1",
+    "type": "pool",
+    "k": 2,
+    "stride": 2
+   },
+   {
+    "name": "conv2",
+    "type": "conv",
+    "cin": 6,
+    "cout": 16,
+    "k": 5,
+    "stride": 1,
+    "pad": 0
+   },
+   {
+    "name": "relu2",
+    "type": "relu"
+   },
+   {
+    "name": "pool2",
+    "type": "pool",
+    "k": 2,
+    "stride": 2
+   },
+   {
+    "name": "conv3",
+    "type": "conv",
+    "cin": 16,
+    "cout": 120,
+    "k": 5,
+    "stride": 1,
+    "pad": 0
+   },
+   {
+    "name": "relu3",
+    "type": "relu"
+   },
+   {
+    "name": "flatten",
+    "type": "flatten"
+   },
+   {
+    "name": "fc1",
+    "type": "linear",
+    "nin": 120,
+    "nout": 84
+   },
+   {
+    "name": "relu4",
+    "type": "relu"
+   },
+   {
+    "name": "fc2",
+    "type": "linear",
+    "nin": 84,
+    "nout": 10
+   }
+  ]
+ },
+ "THEORY_PARAMS": {
+  "L0": 31530,
+  "L1": 20490,
+  "L2": 105866,
+  "L3": 61706
+ },
+ "HEAD_LAYERS": {
+  "L0": [
+   "fc1"
+  ],
+  "L1": [
+   "fc1"
+  ],
+  "L2": [
+   "fc2"
+  ],
+  "L3": [
+   "fc2"
+  ]
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "code": "L2",
+ "seed": 123,
+ "tag": "L2_s123",
+ "params": 105866,
+ "best_epoch": 30,
+ "best_val_acc": 0.9907,
+ "best_val_loss": 0.04436263732910156,
+ "final_train_acc": 0.99992,
+ "final_train_loss": 0.0013384081916697323,
+ "final_val_acc": 0.9907,
+ "final_val_loss": 0.04436263732910156,
+ "best_test_acc": 0.9891,
+ "best_test_loss": 0.0405207376241684,
+ "final_test_acc": 0.9891,
+ "final_test_loss": 0.0405207376241684,
+ "train_time": 214.02103341696784,
+ "epoch_time_mean": 7.12853946670269
+}

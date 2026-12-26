@@ -1,0 +1,19 @@
+{
+ "code": "L2",
+ "seed": 2026,
+ "tag": "L2_s2026",
+ "params": 105866,
+ "best_epoch": 23,
+ "best_val_acc": 0.9895,
+ "best_val_loss": 0.03953555679321289,
+ "final_train_acc": 0.99978,
+ "final_train_loss": 0.001725810644654557,
+ "final_val_acc": 0.9891,
+ "final_val_loss": 0.04289760284423828,
+ "best_test_acc": 0.9906,
+ "best_test_loss": 0.030549481439590454,
+ "final_test_acc": 0.9909,
+ "final_test_loss": 0.035123629987239835,
+ "train_time": 215.2368482920574,
+ "epoch_time_mean": 7.166052812617272
+}

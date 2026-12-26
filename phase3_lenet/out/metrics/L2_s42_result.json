@@ -1,0 +1,19 @@
+{
+ "code": "L2",
+ "seed": 42,
+ "tag": "L2_s42",
+ "params": 105866,
+ "best_epoch": 18,
+ "best_val_acc": 0.9883,
+ "best_val_loss": 0.046139934158325194,
+ "final_train_acc": 0.99988,
+ "final_train_loss": 0.0013886537658795715,
+ "final_val_acc": 0.988,
+ "final_val_loss": 0.051424319458007815,
+ "best_test_acc": 0.9885,
+ "best_test_loss": 0.03411960121393204,
+ "final_test_acc": 0.9906,
+ "final_test_loss": 0.03664779441356659,
+ "train_time": 213.57853579195216,
+ "epoch_time_mean": 7.113884526227291
+}

@@ -1,0 +1,23 @@
+{
+ "BATCH": 128,
+ "LR": 0.1,
+ "MOMENTUM": 0.0,
+ "WEIGHT_DECAY": 0.0,
+ "EPOCHS": 30,
+ "SEEDS": [
+  42,
+  123,
+  2026
+ ],
+ "THREADS": 4,
+ "DEVICE": "cpu",
+ "PROBE_SEED": 777,
+ "PROBE_SIZE": 128,
+ "GRAD_EPOCHS": [
+  1,
+  5,
+  10,
+  20,
+  30
+ ]
+}

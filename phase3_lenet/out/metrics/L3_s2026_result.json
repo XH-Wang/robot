@@ -1,0 +1,19 @@
+{
+ "code": "L3",
+ "seed": 2026,
+ "tag": "L3_s2026",
+ "params": 61706,
+ "best_epoch": 25,
+ "best_val_acc": 0.9884,
+ "best_val_loss": 0.05340595302581787,
+ "final_train_acc": 0.99968,
+ "final_train_loss": 0.0014447239753929899,
+ "final_val_acc": 0.9872,
+ "final_val_loss": 0.05909517230987549,
+ "best_test_acc": 0.9892,
+ "best_test_loss": 0.04344253797531128,
+ "final_test_acc": 0.9884,
+ "final_test_loss": 0.05023161916732788,
+ "train_time": 202.04251208296046,
+ "epoch_time_mean": 6.729571913838542
+}
