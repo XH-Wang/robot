@@ -1,0 +1,34 @@
+{
+  "checkpoint_seed": 42,
+  "fixed_indices": [
+    0,
+    18,
+    61
+  ],
+  "extra_random_count": 7,
+  "extra_random_seed": 20261226,
+  "extra_random_indices": [
+    551,
+    2143,
+    2833,
+    3793,
+    4014,
+    5176,
+    9755
+  ],
+  "all_fixed_indices": [
+    0,
+    18,
+    61,
+    551,
+    2143,
+    2833,
+    3793,
+    4014,
+    5176,
+    9755
+  ],
+  "inference_warmup": 20,
+  "inference_repeats": 100,
+  "macs_definition": "1 multiply-add = 1 MAC; excludes ReLU/pool comparisons and bias adds"
+}

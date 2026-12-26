@@ -1,0 +1,30 @@
+{
+  "seed": 2026,
+  "device": "cuda:0",
+  "dtype": "float32",
+  "batch_size": 128,
+  "epochs": 30,
+  "optimizer": "SGD",
+  "lr": 0.01,
+  "momentum": 0.9,
+  "weight_decay": 0.0,
+  "loss": "CrossEntropyLoss",
+  "amp": false,
+  "data_augmentation": false,
+  "dropout": false,
+  "batchnorm": false,
+  "num_workers": 2,
+  "pin_memory": true,
+  "cudnn_deterministic": true,
+  "cudnn_benchmark": false,
+  "split_seed": 20261226,
+  "train_size": 45000,
+  "val_size": 5000,
+  "test_size": 10000,
+  "train_order": "RandomState(seed*1000+epoch).permutation(45000)",
+  "init": {
+    "conv": "kaiming_normal_(mode=fan_out, nonlinearity=relu, a=0), bias=0",
+    "output_linear": "kaiming_uniform_(a=sqrt(5)) [PyTorch nn.Linear 默认], bias=0"
+  },
+  "best_criterion": "最高验证准确率；相同则取验证 Loss 更低者"
+}

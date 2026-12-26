@@ -1,0 +1,10 @@
+{
+  "seed_test_accuracies": {
+    "42": 0.6831,
+    "123": 0.6724,
+    "2026": 0.6753
+  },
+  "mean_test_accuracy": 0.6769333333333334,
+  "std_test_accuracy_population": 0.004518357617050217,
+  "std_test_accuracy_sample": 0.005533835318595375
+}

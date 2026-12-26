@@ -1,0 +1,446 @@
+{
+  "seed": 2026,
+  "best_epoch": 21,
+  "best_val_acc": 0.6798,
+  "best_val_loss": 0.9846163600921631,
+  "test_correct": 6753,
+  "test_total": 10000,
+  "test_accuracy": 0.6753,
+  "confusion_matrix": [
+    [
+      754,
+      35,
+      25,
+      20,
+      8,
+      6,
+      10,
+      9,
+      107,
+      26
+    ],
+    [
+      30,
+      834,
+      7,
+      10,
+      2,
+      2,
+      12,
+      6,
+      31,
+      66
+    ],
+    [
+      85,
+      15,
+      495,
+      79,
+      67,
+      93,
+      93,
+      41,
+      23,
+      9
+    ],
+    [
+      26,
+      15,
+      72,
+      532,
+      41,
+      161,
+      80,
+      24,
+      29,
+      20
+    ],
+    [
+      52,
+      8,
+      68,
+      88,
+      535,
+      47,
+      117,
+      64,
+      15,
+      6
+    ],
+    [
+      26,
+      11,
+      63,
+      193,
+      24,
+      554,
+      52,
+      47,
+      21,
+      9
+    ],
+    [
+      8,
+      8,
+      44,
+      72,
+      15,
+      30,
+      796,
+      7,
+      11,
+      9
+    ],
+    [
+      34,
+      5,
+      31,
+      48,
+      40,
+      64,
+      18,
+      731,
+      10,
+      19
+    ],
+    [
+      66,
+      46,
+      5,
+      14,
+      3,
+      5,
+      7,
+      5,
+      827,
+      22
+    ],
+    [
+      38,
+      166,
+      10,
+      19,
+      3,
+      2,
+      16,
+      16,
+      35,
+      695
+    ]
+  ],
+  "per_class": [
+    {
+      "class": 0,
+      "name": "airplane",
+      "name_zh": "飞机",
+      "total": 1000,
+      "correct": 754,
+      "errors": 246,
+      "accuracy": 0.754
+    },
+    {
+      "class": 1,
+      "name": "automobile",
+      "name_zh": "汽车",
+      "total": 1000,
+      "correct": 834,
+      "errors": 166,
+      "accuracy": 0.834
+    },
+    {
+      "class": 2,
+      "name": "bird",
+      "name_zh": "鸟",
+      "total": 1000,
+      "correct": 495,
+      "errors": 505,
+      "accuracy": 0.495
+    },
+    {
+      "class": 3,
+      "name": "cat",
+      "name_zh": "猫",
+      "total": 1000,
+      "correct": 532,
+      "errors": 468,
+      "accuracy": 0.532
+    },
+    {
+      "class": 4,
+      "name": "deer",
+      "name_zh": "鹿",
+      "total": 1000,
+      "correct": 535,
+      "errors": 465,
+      "accuracy": 0.535
+    },
+    {
+      "class": 5,
+      "name": "dog",
+      "name_zh": "狗",
+      "total": 1000,
+      "correct": 554,
+      "errors": 446,
+      "accuracy": 0.554
+    },
+    {
+      "class": 6,
+      "name": "frog",
+      "name_zh": "青蛙",
+      "total": 1000,
+      "correct": 796,
+      "errors": 204,
+      "accuracy": 0.796
+    },
+    {
+      "class": 7,
+      "name": "horse",
+      "name_zh": "马",
+      "total": 1000,
+      "correct": 731,
+      "errors": 269,
+      "accuracy": 0.731
+    },
+    {
+      "class": 8,
+      "name": "ship",
+      "name_zh": "船",
+      "total": 1000,
+      "correct": 827,
+      "errors": 173,
+      "accuracy": 0.827
+    },
+    {
+      "class": 9,
+      "name": "truck",
+      "name_zh": "卡车",
+      "total": 1000,
+      "correct": 695,
+      "errors": 305,
+      "accuracy": 0.695
+    }
+  ],
+  "top20_errors": [
+    {
+      "test_index": 5350,
+      "true_class": 9,
+      "true_name": "truck",
+      "pred_class": 1,
+      "pred_name": "automobile",
+      "pred_confidence": 0.9994009733200073,
+      "second_class": 9,
+      "second_name": "truck",
+      "second_probability": 0.0005155493272468448
+    },
+    {
+      "test_index": 7892,
+      "true_class": 1,
+      "true_name": "automobile",
+      "pred_class": 9,
+      "pred_name": "truck",
+      "pred_confidence": 0.9993289709091187,
+      "second_class": 1,
+      "second_name": "automobile",
+      "second_probability": 0.0005166875198483467
+    },
+    {
+      "test_index": 2405,
+      "true_class": 3,
+      "true_name": "cat",
+      "pred_class": 6,
+      "pred_name": "frog",
+      "pred_confidence": 0.9986442923545837,
+      "second_class": 5,
+      "second_name": "dog",
+      "second_probability": 0.0004467847174964845
+    },
+    {
+      "test_index": 7559,
+      "true_class": 8,
+      "true_name": "ship",
+      "pred_class": 1,
+      "pred_name": "automobile",
+      "pred_confidence": 0.9980193376541138,
+      "second_class": 8,
+      "second_name": "ship",
+      "second_probability": 0.000882996479049325
+    },
+    {
+      "test_index": 7004,
+      "true_class": 3,
+      "true_name": "cat",
+      "pred_class": 0,
+      "pred_name": "airplane",
+      "pred_confidence": 0.9980030655860901,
+      "second_class": 2,
+      "second_name": "bird",
+      "second_probability": 0.0015328695299103856
+    },
+    {
+      "test_index": 1595,
+      "true_class": 3,
+      "true_name": "cat",
+      "pred_class": 6,
+      "pred_name": "frog",
+      "pred_confidence": 0.9976032376289368,
+      "second_class": 9,
+      "second_name": "truck",
+      "second_probability": 0.0012222708901390433
+    },
+    {
+      "test_index": 2363,
+      "true_class": 2,
+      "true_name": "bird",
+      "pred_class": 6,
+      "pred_name": "frog",
+      "pred_confidence": 0.997456967830658,
+      "second_class": 9,
+      "second_name": "truck",
+      "second_probability": 0.0014732314739376307
+    },
+    {
+      "test_index": 5498,
+      "true_class": 9,
+      "true_name": "truck",
+      "pred_class": 1,
+      "pred_name": "automobile",
+      "pred_confidence": 0.9968864321708679,
+      "second_class": 9,
+      "second_name": "truck",
+      "second_probability": 0.002033497905358672
+    },
+    {
+      "test_index": 7451,
+      "true_class": 9,
+      "true_name": "truck",
+      "pred_class": 1,
+      "pred_name": "automobile",
+      "pred_confidence": 0.996685802936554,
+      "second_class": 9,
+      "second_name": "truck",
+      "second_probability": 0.0030489463824778795
+    },
+    {
+      "test_index": 7351,
+      "true_class": 2,
+      "true_name": "bird",
+      "pred_class": 1,
+      "pred_name": "automobile",
+      "pred_confidence": 0.9955352544784546,
+      "second_class": 2,
+      "second_name": "bird",
+      "second_probability": 0.0012421354185789824
+    },
+    {
+      "test_index": 6510,
+      "true_class": 4,
+      "true_name": "deer",
+      "pred_class": 9,
+      "pred_name": "truck",
+      "pred_confidence": 0.995332658290863,
+      "second_class": 1,
+      "second_name": "automobile",
+      "second_probability": 0.0028098109178245068
+    },
+    {
+      "test_index": 2128,
+      "true_class": 4,
+      "true_name": "deer",
+      "pred_class": 6,
+      "pred_name": "frog",
+      "pred_confidence": 0.9953299760818481,
+      "second_class": 4,
+      "second_name": "deer",
+      "second_probability": 0.0034602328669279814
+    },
+    {
+      "test_index": 7792,
+      "true_class": 9,
+      "true_name": "truck",
+      "pred_class": 1,
+      "pred_name": "automobile",
+      "pred_confidence": 0.994739830493927,
+      "second_class": 9,
+      "second_name": "truck",
+      "second_probability": 0.005160808563232422
+    },
+    {
+      "test_index": 6832,
+      "true_class": 1,
+      "true_name": "automobile",
+      "pred_class": 9,
+      "pred_name": "truck",
+      "pred_confidence": 0.994642972946167,
+      "second_class": 1,
+      "second_name": "automobile",
+      "second_probability": 0.004045573063194752
+    },
+    {
+      "test_index": 1399,
+      "true_class": 2,
+      "true_name": "bird",
+      "pred_class": 0,
+      "pred_name": "airplane",
+      "pred_confidence": 0.9945037364959717,
+      "second_class": 2,
+      "second_name": "bird",
+      "second_probability": 0.003950572572648525
+    },
+    {
+      "test_index": 9352,
+      "true_class": 1,
+      "true_name": "automobile",
+      "pred_class": 8,
+      "pred_name": "ship",
+      "pred_confidence": 0.993500292301178,
+      "second_class": 1,
+      "second_name": "automobile",
+      "second_probability": 0.004661911632865667
+    },
+    {
+      "test_index": 6030,
+      "true_class": 8,
+      "true_name": "ship",
+      "pred_class": 1,
+      "pred_name": "automobile",
+      "pred_confidence": 0.9934108853340149,
+      "second_class": 8,
+      "second_name": "ship",
+      "second_probability": 0.0048305741511285305
+    },
+    {
+      "test_index": 3320,
+      "true_class": 2,
+      "true_name": "bird",
+      "pred_class": 7,
+      "pred_name": "horse",
+      "pred_confidence": 0.9934104084968567,
+      "second_class": 5,
+      "second_name": "dog",
+      "second_probability": 0.0034965958911925554
+    },
+    {
+      "test_index": 4445,
+      "true_class": 9,
+      "true_name": "truck",
+      "pred_class": 1,
+      "pred_name": "automobile",
+      "pred_confidence": 0.9930822849273682,
+      "second_class": 9,
+      "second_name": "truck",
+      "second_probability": 0.006692548282444477
+    },
+    {
+      "test_index": 1382,
+      "true_class": 2,
+      "true_name": "bird",
+      "pred_class": 0,
+      "pred_name": "airplane",
+      "pred_confidence": 0.9924858808517456,
+      "second_class": 2,
+      "second_name": "bird",
+      "second_probability": 0.006193652283400297
+    }
+  ],
+  "total_errors": 3247
+}

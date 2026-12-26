@@ -1,0 +1,6 @@
+{
+  "method": "HTTP Range x8 并发 (Python urllib, 官方地址 https://www.cs.toronto.edu/~kriz/cifar-10-python.tar.gz)",
+  "download_seconds": 76.727,
+  "size_bytes": 170498071,
+  "md5": "c58f30108f718f92721af3b95e74349a"
+}

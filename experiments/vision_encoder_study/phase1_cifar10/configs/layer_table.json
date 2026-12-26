@@ -1,0 +1,221 @@
+{
+  "rows": [
+    {
+      "layer": "Input",
+      "type": "Identity",
+      "input_shape": [
+        1,
+        3,
+        32,
+        32
+      ],
+      "output_shape": [
+        1,
+        3,
+        32,
+        32
+      ],
+      "weight_shape": null,
+      "bias_shape": null,
+      "params": 0,
+      "macs_per_image": 0,
+      "intermediate_elements_per_image": 3072,
+      "float32_memory_bytes_per_image": 12288
+    },
+    {
+      "layer": "Conv1",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        3,
+        32,
+        32
+      ],
+      "output_shape": [
+        1,
+        16,
+        32,
+        32
+      ],
+      "weight_shape": [
+        16,
+        3,
+        3,
+        3
+      ],
+      "bias_shape": [
+        16
+      ],
+      "params": 448,
+      "macs_per_image": 442368,
+      "intermediate_elements_per_image": 16384,
+      "float32_memory_bytes_per_image": 65536
+    },
+    {
+      "layer": "ReLU1",
+      "type": "ReLU",
+      "input_shape": [
+        1,
+        16,
+        32,
+        32
+      ],
+      "output_shape": [
+        1,
+        16,
+        32,
+        32
+      ],
+      "weight_shape": null,
+      "bias_shape": null,
+      "params": 0,
+      "macs_per_image": 0,
+      "intermediate_elements_per_image": 16384,
+      "float32_memory_bytes_per_image": 65536
+    },
+    {
+      "layer": "Pool1",
+      "type": "MaxPool2d",
+      "input_shape": [
+        1,
+        16,
+        32,
+        32
+      ],
+      "output_shape": [
+        1,
+        16,
+        16,
+        16
+      ],
+      "weight_shape": null,
+      "bias_shape": null,
+      "params": 0,
+      "macs_per_image": 0,
+      "intermediate_elements_per_image": 4096,
+      "float32_memory_bytes_per_image": 16384
+    },
+    {
+      "layer": "Conv2",
+      "type": "Conv2d",
+      "input_shape": [
+        1,
+        16,
+        16,
+        16
+      ],
+      "output_shape": [
+        1,
+        32,
+        16,
+        16
+      ],
+      "weight_shape": [
+        32,
+        16,
+        3,
+        3
+      ],
+      "bias_shape": [
+        32
+      ],
+      "params": 4640,
+      "macs_per_image": 1179648,
+      "intermediate_elements_per_image": 8192,
+      "float32_memory_bytes_per_image": 32768
+    },
+    {
+      "layer": "ReLU2",
+      "type": "ReLU",
+      "input_shape": [
+        1,
+        32,
+        16,
+        16
+      ],
+      "output_shape": [
+        1,
+        32,
+        16,
+        16
+      ],
+      "weight_shape": null,
+      "bias_shape": null,
+      "params": 0,
+      "macs_per_image": 0,
+      "intermediate_elements_per_image": 8192,
+      "float32_memory_bytes_per_image": 32768
+    },
+    {
+      "layer": "Pool2",
+      "type": "MaxPool2d",
+      "input_shape": [
+        1,
+        32,
+        16,
+        16
+      ],
+      "output_shape": [
+        1,
+        32,
+        8,
+        8
+      ],
+      "weight_shape": null,
+      "bias_shape": null,
+      "params": 0,
+      "macs_per_image": 0,
+      "intermediate_elements_per_image": 2048,
+      "float32_memory_bytes_per_image": 8192
+    },
+    {
+      "layer": "Flatten",
+      "type": "Flatten",
+      "input_shape": [
+        1,
+        32,
+        8,
+        8
+      ],
+      "output_shape": [
+        1,
+        2048
+      ],
+      "weight_shape": null,
+      "bias_shape": null,
+      "params": 0,
+      "macs_per_image": 0,
+      "intermediate_elements_per_image": 2048,
+      "float32_memory_bytes_per_image": 8192
+    },
+    {
+      "layer": "Linear Head",
+      "type": "Linear",
+      "input_shape": [
+        1,
+        2048
+      ],
+      "output_shape": [
+        1,
+        10
+      ],
+      "weight_shape": [
+        10,
+        2048
+      ],
+      "bias_shape": [
+        10
+      ],
+      "params": 20490,
+      "macs_per_image": 20480,
+      "intermediate_elements_per_image": 10,
+      "float32_memory_bytes_per_image": 40
+    }
+  ],
+  "encoder_params": 5088,
+  "head_params": 20490,
+  "total_params": 25578,
+  "total_macs_per_image": 1642496,
+  "total_intermediate_elements_per_image": 60426,
+  "total_float32_memory_bytes_per_image": 241704
+}

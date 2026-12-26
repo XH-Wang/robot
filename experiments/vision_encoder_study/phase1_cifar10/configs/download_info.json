@@ -1,0 +1,72 @@
+{
+  "url": "https://www.cs.toronto.edu/~kriz/cifar-10-python.tar.gz",
+  "redirected_host": "cave.cs.toronto.edu",
+  "expected_md5": "c58f30108f718f92721af3b95e74349a",
+  "data_dir": "/home/kk/vision_encoder_study/phase1_cifar10/data",
+  "timestamp": "2026-12-26T17:58:42",
+  "status": "downloaded_and_verified",
+  "download_seconds": 76.727,
+  "download_method": "HTTP Range x8 并发 (Python urllib, 官方地址 https://www.cs.toronto.edu/~kriz/cifar-10-python.tar.gz)",
+  "tar_file": "/home/kk/vision_encoder_study/phase1_cifar10/data/cifar-10-python.tar.gz",
+  "tar_size_bytes": 170498071,
+  "tar_size_MiB": 162.5996,
+  "md5": "c58f30108f718f92721af3b95e74349a",
+  "sha256": "6d958be074577803d12ecdefd02955f39262c83c16fe9348329d7fe0b5c001ce",
+  "md5_match": true,
+  "train_samples": 50000,
+  "test_samples": 10000,
+  "image_shape_chw": [
+    3,
+    32,
+    32
+  ],
+  "classes": [
+    "airplane",
+    "automobile",
+    "bird",
+    "cat",
+    "deer",
+    "dog",
+    "frog",
+    "horse",
+    "ship",
+    "truck"
+  ],
+  "class_to_idx": {
+    "airplane": 0,
+    "automobile": 1,
+    "bird": 2,
+    "cat": 3,
+    "deer": 4,
+    "dog": 5,
+    "frog": 6,
+    "horse": 7,
+    "ship": 8,
+    "truck": 9
+  },
+  "train_class_counts": {
+    "airplane": 5000,
+    "automobile": 5000,
+    "bird": 5000,
+    "cat": 5000,
+    "deer": 5000,
+    "dog": 5000,
+    "frog": 5000,
+    "horse": 5000,
+    "ship": 5000,
+    "truck": 5000
+  },
+  "test_class_counts": {
+    "airplane": 1000,
+    "automobile": 1000,
+    "bird": 1000,
+    "cat": 1000,
+    "deer": 1000,
+    "dog": 1000,
+    "frog": 1000,
+    "horse": 1000,
+    "ship": 1000,
+    "truck": 1000
+  },
+  "verified": true
+}
